@@ -22,3 +22,9 @@ Documentation for the open-source projects of [codeonym-oss](https://github.com/
 : Turn a Playwright script into a narrated, polished demo video, the same way every time, with a plugin
   that teaches Claude Code and Codex to make them. [npm](https://www.npmjs.com/package/flow-reel) ·
   [GitHub](https://github.com/codeonym-oss/flow-reel)
+
+[envcharter](https://docs.codeonym.work/projects/envcharter/)
+: Contracts for env files: say what each value must be in `# @env` comments, then validate, generate and
+  rotate from the command line, VS Code and JetBrains IDEs.
+  [VS Code](https://marketplace.visualstudio.com/items?itemName=codeonym-oss.envcharter) ·
+  [GitHub](https://github.com/codeonym-oss/envcharter)
